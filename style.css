@@ -1,0 +1,52 @@
+body {
+    margin: 0;
+    font-family: system-ui, sans-serif;
+    background: #f9f9f9;
+    color: #222;
+  }
+  
+  header {
+    text-align: center;
+    padding: 1rem;
+  }
+  
+  .controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 1rem;
+    justify-content: center;
+    background: #ffffff;
+  }
+  
+  .controls label {
+    display: flex;
+    flex-direction: column;
+    font-size: 0.85rem;
+  }
+  
+  button {
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+  }
+  
+  #ayahContainerWrapper {
+    position: relative;
+    max-width: 900px;
+    margin: 1rem auto;
+    padding: 1rem;
+  }
+  
+  #ayahContainer {
+    font-family: "Amiri Quran", serif;
+    text-align: center;
+    line-height: 2;
+    user-select: none;
+  }
+  
+  #traceCanvas {
+    position: absolute;
+    inset: 0;
+    touch-action: none;
+  }
+  
